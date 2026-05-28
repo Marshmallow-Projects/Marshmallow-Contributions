@@ -13,7 +13,7 @@ Marshmallow.Projects supports community-driven engineering by contributing to op
 [![Star Repo](https://img.shields.io/github/stars/Marshmallow-Projects/Marshmallow-Contributions?style=social)](https://github.com/Marshmallow-Projects/Marshmallow-Contributions/stargazers)
 
 - Total documented contributions: 1
-- Pull requests merged: 0 (pending review)
+- Pull requests merged: 0 (1 pending review)
 - Issues advanced or resolved: 1
 - Repositories supported: 1
 - Focus areas: Discord Infrastructure, AI Automation, Cybersecurity Tooling, Crypto Analytics
@@ -46,9 +46,9 @@ Have a project issue or opportunity? [Submit it here](https://github.com/Marshma
 
 ## Recent Contributions
 
-| Date [DD-MM-YYYY] | Category | Repository | Contribution | PR | Issue / Discussion | Commit | Status |
+| Date | Category | Repository | Contribution | PR | Issue / Discussion | Commit | Status |
 |---|---|---|---|---|---|---|---|
-| 29-05-2026 | Cybersecurity Tooling | `WGDashboard/WGDashboard` | [Fix peer tracking disabled by default; include endpoint history in backup/restore](Contributions/cybersecurity/wgdashboard-1275-peer-tracking-default.md) | [#1288](https://github.com/WGDashboard/WGDashboard/pull/1288) | [#1275](https://github.com/WGDashboard/WGDashboard/issues/1275) | [fac4f19](https://github.com/ViperNetwork/WGDashboard/commit/fac4f19b37aac811b32d214bb21846f0600a0d41) | Open |
+| 29-05-2026 | Cybersecurity Tooling | [`WGDashboard/WGDashboard`](https://github.com/WGDashboard/WGDashboard) | [Fix peer tracking disabled by default; include endpoint history in backup/restore](Contributions/cybersecurity/wgdashboard-1275-peer-tracking-default.md) | [#1288](https://github.com/WGDashboard/WGDashboard/pull/1288) | [#1275](https://github.com/WGDashboard/WGDashboard/issues/1275) | [fac4f19](https://github.com/ViperNetwork/WGDashboard/commit/fac4f19b37aac811b32d214bb21846f0600a0d41) | Open |
 
 ## How to Use This Repository
 
