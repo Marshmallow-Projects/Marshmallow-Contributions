@@ -1,7 +1,7 @@
 # Fix peer tracking disabled by default; include endpoint history in backup/restore
 
 ## Repository
-- `WGDashboard/WGDashboard`
+- [`WGDashboard/WGDashboard`](https://github.com/WGDashboard/WGDashboard)
 
 ## Date
 - 29-05-2026
@@ -24,11 +24,11 @@ Three additional pre-existing defects compounded the regression:
 
 ## Solution
 
-- Changed the default for `peer_tracking` from `"false"` to `"true"` in `DashboardConfig.py`, restoring pre-regression behaviour. Existing installs with an explicit value in their config file are unaffected.
-- Added `extend_existing=True` to `peersHistoryEndpointTable`, consistent with every other table definition in `createDatabase()`.
-- Added `_history_endpoint` to `__dropDatabase()` so stale rows are cleared before a restore.
-- Added `peersHistoryEndpointTable` to `__dumpDatabase()` so endpoint history is included in backup files and survives backup/restore cycles.
-- Removed a debug `print()` statement that fired every 10 seconds per active configuration once tracking was enabled.
+1. Changed the default for `peer_tracking` from `"false"` to `"true"` in `DashboardConfig.py`, restoring pre-regression behaviour. Existing installs with an explicit value in their config file are unaffected.
+2. Added `extend_existing=True` to `peersHistoryEndpointTable`, consistent with every other table definition in `createDatabase()`.
+3. Added `_history_endpoint` to `__dropDatabase()` so stale rows are cleared before a restore.
+4. Added `peersHistoryEndpointTable` to `__dumpDatabase()` so endpoint history is included in backup files and survives backup/restore cycles.
+5. Removed a debug `print()` statement that fired every 10 seconds per active configuration once tracking was enabled.
 
 ## Outcome
 
