@@ -12,15 +12,16 @@ Marshmallow.Projects supports community-driven engineering by contributing to op
 
 [![Star Repo](https://img.shields.io/github/stars/Marshmallow-Projects/Marshmallow-Contributions?style=social)](https://github.com/Marshmallow-Projects/Marshmallow-Contributions/stargazers)
 
-- Total documented contributions: 1
-- Pull requests merged: 0 (1 pending review)
-- Issues advanced or resolved: 1
-- Repositories supported: 1
+- Total documented contributions: 2
+- Pull requests merged: 0 (2 pending review)
+- Issues advanced or resolved: 6
+- Repositories supported: 2
 - Focus areas: Discord Infrastructure, AI Automation, Cybersecurity Tooling, Crypto Analytics
 
 ## Categories
 
 - `Contributions/discord` — Discord bot infrastructure and library support
+- `Contributions/ai-automation` — Portable AI tooling, LLM infrastructure, and AI automation scripts
 - `Contributions/crypto-analytics` — Crypto analytics tooling and research
 - `Contributions/cybersecurity` — Security tooling, vulnerability fixes, and hardening
 - `Contributions/Contribution-Entry-Template.md` — Standard contribution entry template
@@ -48,6 +49,7 @@ Have a project issue or opportunity? [Submit it here](https://github.com/Marshma
 
 | Date | Category | Repository | Contribution | PR | Issue / Discussion | Commit | Status |
 |---|---|---|---|---|---|---|---|
+| 06-06-2026 | AI Automation | [`techjarves/Portable-AI-USB`](https://github.com/techjarves/Portable-AI-USB) | [Fix Intel Mac support, RAM pre-flight check, TLS revocation, Ollama readiness poll, model pref on re-install](Contributions/ai-automation/portable-ai-usb-multi-issue.md) | [#63](https://github.com/techjarves/Portable-AI-USB/pull/63) | [#49](https://github.com/techjarves/Portable-AI-USB/issues/49), [#46](https://github.com/techjarves/Portable-AI-USB/issues/46), [#60](https://github.com/techjarves/Portable-AI-USB/issues/60), [#61](https://github.com/techjarves/Portable-AI-USB/issues/61), [#62](https://github.com/techjarves/Portable-AI-USB/issues/62) | [204e8cd](https://github.com/ViperNetwork/Portable-AI-USB/commit/204e8cd4097d06443edbabffcf491bce46b100c5) | Open |
 | 29-05-2026 | Cybersecurity Tooling | [`WGDashboard/WGDashboard`](https://github.com/WGDashboard/WGDashboard) | [Fix peer tracking disabled by default; include endpoint history in backup/restore](Contributions/cybersecurity/wgdashboard-1275-peer-tracking-default.md) | [#1288](https://github.com/WGDashboard/WGDashboard/pull/1288) | [#1275](https://github.com/WGDashboard/WGDashboard/issues/1275) | [fac4f19](https://github.com/ViperNetwork/WGDashboard/commit/fac4f19b37aac811b32d214bb21846f0600a0d41) | Open |
 
 ## How to Use This Repository
